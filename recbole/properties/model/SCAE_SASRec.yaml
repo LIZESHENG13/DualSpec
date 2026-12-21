@@ -1,0 +1,32 @@
+n_layers: 2
+n_heads: 2
+hidden_size: 128
+inner_size: 256
+hidden_dropout_prob: 0.5
+attn_dropout_prob: 0.3
+hidden_act: 'gelu'
+layer_norm_eps: 1e-12
+initializer_range: 0.02
+loss_type: 'CE'
+
+# Unified Dual-Spectrum SCAE defaults (dimensionless auto-scaling across all datasets!)
+scae_auto_scale: True
+scae_c_eta: 0.25
+scae_c_lam: 20.0
+scae_eta: 5.0
+scae_lam: 250.0
+scae_gamma_tr: 0.8
+scae_gamma_ev: 0.70
+scae_gram_mode: 'seq_prefix'
+scae_n_folds: 5
+scae_top_b: 128
+scae_svd_alpha: 0.40
+scae_kd_weight: 3.0
+scae_kd_temp: 1.8
+scae_kd_topk: 96
+scae_tail_weight: 2.0
+scae_tail_batch: 256
+scae_tail_mode: '2item'
+scae_anchored: True
+scae_id_l2: 0.0005
+dual_alpha: 0.18

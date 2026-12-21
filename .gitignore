@@ -1,0 +1,26 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Datasets, checkpoints, logs, and temporary caches (repo root only)
+/dataset/
+/saved/
+/log/
+/log_tensorboard/
+/tmp/
+/results/
+*.pth
+*.pt
+*.npy
+*.npz
+*.pkl
+*.log
+
+# OS / IDE artifacts
+.DS_Store
+.vscode/
+.idea/
+*.swp
